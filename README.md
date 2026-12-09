@@ -1,6 +1,7 @@
 # FORM-21238: Disproof of Problem 1.2 on Super $(a, 3)$-Edge-Antimagic Total Labelings of Disjoint Unions of Uniform Caterpillars (Lean 4)
 
 [![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR%20%234714-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4714)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24990838.svg)](https://doi.org/10.5281/zenodo.24990838)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) formalization and complete mathematical resolution of **Section 1, Problem 1.2** (posed by Martin Bača) from S. Arumugam, M. Bača, D. Fronček, J. Ryan, and K. A. Sugeng, *Some open problems on graph labelings*, AKCE Int. J. Graphs Comb. 10(2), 2013, pp. 237–243 ([doi:10.1080/09728600.2013.12088740](https://doi.org/10.1080/09728600.2013.12088740)).
 
